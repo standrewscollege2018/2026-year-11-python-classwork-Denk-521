@@ -1,0 +1,14 @@
+Child_age = int(input("What is your age?")"Years old")
+if Child_age < 13:
+    print("You pay the child price")
+else:
+    print("You pay the adult price")
+
+Person_weight = int(input("What is your weight")"KG")
+if Person_weight < "100":
+    print("You are under the limit for our weight system, enjoy!")
+else:
+    print("You are over our weighting system, so please head to the exit!")
+
+
+
